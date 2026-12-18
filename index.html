@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DBPTZX AI – Discover the World of AI | AI Tools Directory</title>
+  <meta name="description" content="DBPTZX AI is a curated directory of AI tools. Search and filter hundreds of AI chatbots, image and video generators, coding assistants, writing tools and more, all in one place.">
+  <meta name="theme-color" content="#0F0E0E">
+  <link rel="canonical" href="https://dbptzx.co.in/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DBPTZX AI">
+  <meta property="og:title" content="DBPTZX AI – Discover the World of AI">
+  <meta property="og:description" content="A curated, searchable directory of AI tools across chatbots, image, video, coding, writing, music, voice and more.">
+  <meta property="og:url" content="https://dbptzx.co.in/">
+  <meta property="og:image" content="https://dbptzx.co.in/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DBPTZX AI – Discover the World of AI">
+  <meta name="twitter:description" content="A curated, searchable directory of AI tools across chatbots, image, video, coding, writing, music, voice and more.">
+  <meta name="twitter:image" content="https://dbptzx.co.in/assets/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "DBPTZX AI",
+    "url": "https://dbptzx.co.in/",
+    "description": "A curated directory of AI tools.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://dbptzx.co.in/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-glow" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+
+  <header class="nav" id="siteNav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="DBPTZX AI home">
+        <img src="logo.svg" alt="" width="38" height="38">
+        <span class="brand-text">DBPTZX <b>AI</b></span>
+      </a>
+      <nav id="primaryNav" class="nav-links" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#directory">Directory</a>
+        <a href="#recent">New</a>
+        <a href="#newsletter" data-newsletter-link>Newsletter</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#directory">Browse tools</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" aria-labelledby="heroTitle">
+      <p class="eyebrow reveal"><span class="dot"></span> Curated AI tools directory</p>
+      <h1 id="heroTitle" class="reveal">Discover <span class="grad" id="heroCount">498</span> AI Tools</h1>
+      <p class="tagline reveal">Discover the World of AI.</p>
+      <p class="hero-sub reveal">Find the best AI websites in one place. Search by name or what you want to do, then filter by category and pricing to find the right tool fast.</p>
+
+      <form class="search-box glass reveal" id="heroSearchForm" role="search" aria-label="Search AI tools">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="heroSearch" class="sr-only">Search AI tools</label>
+        <input id="heroSearch" type="search" placeholder="Search AI tools, e.g. “video”, “coding”, “Midjourney”…" autocomplete="off" spellcheck="false">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+
+      <div class="chips reveal" role="group" aria-label="Quick searches">
+        <span class="chips-label">Try:</span>
+        <button type="button" class="chip" data-quick="chatbot">chatbot</button>
+        <button type="button" class="chip" data-quick="image">image</button>
+        <button type="button" class="chip" data-quick="video">video</button>
+        <button type="button" class="chip" data-quick="coding">coding</button>
+        <button type="button" class="chip" data-quick="voice">voice</button>
+        <button type="button" class="chip" data-quick="presentation">presentation</button>
+      </div>
+
+      <dl class="stats reveal" aria-label="Directory statistics">
+        <div class="stat glass"><dt>AI tools listed</dt><dd id="statTools">498</dd></div>
+        <div class="stat glass"><dt>Categories</dt><dd id="statCats">21</dd></div>
+        <div class="stat glass"><dt>Free or freemium</dt><dd id="statFree">–</dd></div>
+      </dl>
+    </section>
+
+    <div id="loadError" class="container notice glass" role="alert" hidden>
+      <strong>The tool catalog could not be loaded.</strong>
+      <span>This site fetches <code>tools.json</code>, so it must be served over http(s) (for example with <code>python3 -m http.server</code>) rather than opened directly from the file system.</span>
+    </div>
+
+    <!-- TRENDING -->
+    <section class="section container" id="trending" aria-labelledby="trendingTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">Editor’s selection</p>
+          <h2 id="trendingTitle">Trending AI tools</h2>
+        </div>
+        <a class="link-arrow" href="#directory" data-show-trending>See all trending →</a>
+      </div>
+      <div class="grid" id="trendingGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section container" id="categories" aria-labelledby="categoriesTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">Browse by use case</p>
+          <h2 id="categoriesTitle">Popular categories</h2>
+        </div>
+      </div>
+      <div class="cat-grid" id="categoryGrid"></div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section container" id="featured" aria-labelledby="featuredTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">Editor’s picks</p>
+          <h2 id="featuredTitle">Featured AI tools</h2>
+        </div>
+        <a class="link-arrow" href="#directory" data-show-featured>See all featured →</a>
+      </div>
+      <div class="grid grid-featured" id="featuredGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- DIRECTORY -->
+    <section class="section container" id="directory" aria-labelledby="directoryTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">Full catalog</p>
+          <h2 id="directoryTitle">All AI tools</h2>
+        </div>
+        <p class="dir-note">Listings are compiled by hand and grow over time. Always confirm details on the official site.</p>
+      </div>
+
+      <div class="toolbar glass" role="search" aria-label="Filter AI tools">
+        <div class="field field-search">
+          <label for="dirSearch">Search</label>
+          <input id="dirSearch" type="search" placeholder="Search by name or description" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label for="catSelect">Category</label>
+          <select id="catSelect"><option value="all">All categories</option></select>
+        </div>
+        <div class="field">
+          <label for="sortSelect">Sort by</label>
+          <select id="sortSelect">
+            <option value="popular">Popular (editor’s ranking)</option>
+            <option value="az">A–Z</option>
+            <option value="recent">Recently added</option>
+          </select>
+        </div>
+        <fieldset class="field field-price">
+          <legend>Pricing</legend>
+          <div class="pills" id="pricePills">
+            <button type="button" class="pill is-active" data-price="all" aria-pressed="true">All</button>
+            <button type="button" class="pill" data-price="Free" aria-pressed="false">Free</button>
+            <button type="button" class="pill" data-price="Freemium" aria-pressed="false">Freemium</button>
+            <button type="button" class="pill" data-price="Paid" aria-pressed="false">Paid</button>
+          </div>
+        </fieldset>
+        <button type="button" class="btn btn-ghost" id="clearFilters">Clear filters</button>
+      </div>
+
+      <p class="results-meta" id="resultsMeta" role="status" aria-live="polite"></p>
+      <div class="grid" id="toolGrid"></div>
+
+      <div class="empty glass" id="emptyState" hidden>
+        <div class="empty-icon" aria-hidden="true">🔎</div>
+        <h3>No tools found</h3>
+        <p>Nothing matches your current search and filters. Try a different keyword or clear the filters.</p>
+        <button type="button" class="btn btn-primary" id="emptyClear">Clear filters</button>
+      </div>
+
+      <div class="more-wrap"><button type="button" class="btn btn-ghost" id="loadMore" hidden>Load more tools</button></div>
+    </section>
+
+    <!-- RECENT -->
+    <section class="section container" id="recent" aria-labelledby="recentTitle">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">Latest in the directory</p>
+          <h2 id="recentTitle">Recently added tools</h2>
+        </div>
+        <a class="link-arrow" href="#directory" data-show-recent>See all recent →</a>
+      </div>
+      <div class="grid" id="recentGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- NEWSLETTER (shown only when a signup endpoint is configured in script.js) -->
+    <section class="section container" id="newsletter" aria-labelledby="newsletterTitle" hidden>
+      <div class="newsletter glass reveal">
+        <div>
+          <p class="kicker">Stay in the loop</p>
+          <h2 id="newsletterTitle">Get new AI tools in your inbox</h2>
+          <p class="muted">Occasional updates when new tools are added to the directory. No spam, unsubscribe any time.</p>
+        </div>
+        <form id="newsletterForm" novalidate>
+          <label for="nlEmail" class="sr-only">Email address</label>
+          <input id="nlEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <p class="form-msg" id="nlMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="DBPTZX AI home">
+          <img src="logo.svg" alt="" width="34" height="34">
+          <span class="brand-text">DBPTZX <b>AI</b></span>
+        </a>
+        <p class="muted">Discover the World of AI. A curated directory that helps you find the right AI tool quickly.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#trending">Trending tools</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Featured tools</a></li>
+          <li><a href="#directory">Full directory</a></li>
+          <li><a href="#recent">Recently added</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Top categories</h3>
+        <ul id="footerCats"></ul>
+      </div>
+      <div class="footer-note">
+        <h3>About the listings</h3>
+        <p class="muted">DBPTZX AI is an independent directory and is not affiliated with the tools listed. Descriptions and pricing labels are summaries that may change, and the links point to each tool’s main website. “Trending”, “Featured” and “Popular” reflect an editorial selection, not usage statistics.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> DBPTZX AI · dbptzx.co.in</p>
+      <a href="#top" class="link-arrow">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
